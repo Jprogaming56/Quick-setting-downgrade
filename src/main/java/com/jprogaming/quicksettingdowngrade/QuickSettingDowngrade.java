@@ -20,6 +20,7 @@ public class QuickSettingDowngrade {
 
         if (FMLEnvironment.dist == Dist.CLIENT) {
             MinecraftForge.EVENT_BUS.register(new FirstLaunch());
+            MinecraftForge.EVENT_BUS.register(new FreezeLogger());
         }
     }
 }

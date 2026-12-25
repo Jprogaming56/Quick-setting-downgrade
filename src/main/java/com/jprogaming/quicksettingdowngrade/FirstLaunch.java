@@ -24,7 +24,7 @@ import java.util.List;
 public class FirstLaunch {
     private static final Logger LOGGER = LogUtils.getLogger();
 
-    private final Path marker = FMLPaths.CONFIGDIR.get().resolve("quicksettingdowngrade.done");
+    private final Path marker = FMLPaths.CONFIGDIR.get().resolve("quicksettingdowngrade-1.1.done");
     private boolean finished;
 
     @SubscribeEvent
@@ -66,6 +66,9 @@ public class FirstLaunch {
         options.entityShadows().set(false);
         options.entityDistanceScaling().set(0.5);
         options.biomeBlendRadius().set(0);
+        // A steady cap leaves spare CPU for chunk loading and memory cleanup.
+        options.framerateLimit().set(60);
+        options.enableVsync().set(false);
         options.prioritizeChunkUpdates().set(PrioritizeChunkUpdates.NONE);
 
         if (options.mipmapLevels().get() != 0) {
