@@ -23,5 +23,4 @@ A gameplay freeze of half a second or more is written to `logs/latest.log`, and 
 
 ## Getting the jar
 
-Open the **Actions** tab, pick the latest successful **Build** run and download the artifact.
-Unzip it and put the jar in the instance's `mods` folder.
+Open **Releases**, download the `.jar` and put it in the instance's `mods` folder.
